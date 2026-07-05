@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Prevent canvas from being selected during drag */
+canvas {
+  user-select: none;
+  display: block;
+}
